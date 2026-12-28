@@ -5,147 +5,263 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Growth By Click — Client Details</title>
 <meta name="description" content="Growth By Click — E-commerce & Digital Marketing Agency. Amazon, Flipkart, Meesho account management, proposals, portfolio and contact details.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--ivory:#F7F5EF;--deep:#013C48;--teal:#008A9E;--gold:#C9A24B;--ink:#17323a;--muted:#5b737a;--card:#fff;--line:#e3ded2}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.55;padding-bottom:84px}
-.wrap{max-width:720px;margin:0 auto;padding:0 18px}
-header{background:var(--deep);color:#fff;padding:34px 0 28px;text-align:center}
-header img{width:92px;height:92px;border-radius:50%;background:#fff;padding:6px}
-header h1{font-size:30px;margin:14px 0 4px;letter-spacing:.3px}
-header p{color:#cfe6ea;font-size:15px;max-width:520px;margin:0 auto}
-.offer{background:var(--gold);color:#231a05;text-align:center;padding:14px 18px;font-weight:700;font-size:16px}
-.offer small{display:block;font-weight:500;font-size:13px}
-section{padding:26px 0 4px}
-h2{font-size:20px;color:var(--deep);margin-bottom:6px}
-.sub{color:var(--muted);font-size:14px;margin-bottom:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
-.card h3{font-size:16px;color:var(--deep);margin-bottom:4px}
-.card p{font-size:14px;color:var(--muted)}
-.btnrow{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
-.btn{display:inline-block;padding:11px 18px;border-radius:10px;text-decoration:none;font-weight:600;font-size:14px}
-.btn:active{transform:scale(.97)}
-.btn-primary{background:var(--teal);color:#fff}
+:root{--ivory:#F7F5EF;--deep:#013C48;--deep2:#012A33;--teal:#008A9E;--teal2:#00B4C8;--gold:#C9A24B;--gold2:#E8C97A;--ink:#17323a;--muted:#5b737a;--line:#e6e0d0}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.55;padding-bottom:92px;overflow-x:hidden}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px;position:relative;z-index:2}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;background:radial-gradient(120% 140% at 85% -10%,#0a5a6b 0%,var(--deep) 45%,var(--deep2) 100%);color:#fff;padding:52px 0 64px;overflow:hidden;text-align:center}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none}
+.hero::before{width:340px;height:340px;background:var(--teal2);top:-140px;right:-90px;animation:drift 11s ease-in-out infinite alternate}
+.hero::after{width:300px;height:300px;background:var(--gold);bottom:-170px;left:-100px;opacity:.35;animation:drift 13s ease-in-out infinite alternate-reverse}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(-36px,30px) scale(1.12)}}
+.hero .grid-lines{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(75% 70% at 50% 35%,#000 30%,transparent 100%)}
+.logo-ring{width:108px;height:108px;margin:0 auto;border-radius:50%;padding:3px;background:conic-gradient(from 0deg,var(--gold),var(--teal2),var(--gold));animation:spin 9s linear infinite;box-shadow:0 18px 44px rgba(0,0,0,.35)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.logo-ring img{width:100%;height:100%;border-radius:50%;background:#fff;padding:7px;animation:spin 9s linear infinite reverse;display:block}
+.eyebrow{margin-top:22px;font-size:12px;letter-spacing:3.5px;text-transform:uppercase;color:var(--gold2);font-weight:700}
+.hero h1{font-family:Fraunces,Georgia,serif;font-size:clamp(38px,9vw,56px);line-height:1.05;margin:10px 0 12px;font-weight:700}
+.hero h1 .shine{background:linear-gradient(100deg,#fff 30%,var(--gold2) 50%,#fff 70%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4.5s ease-in-out infinite}
+@keyframes shine{0%,100%{background-position:110% 0}50%{background-position:-10% 0}}
+.hero p{color:#cfe6ea;font-size:16px;max-width:540px;margin:0 auto}
+.platforms{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.platforms span{border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);backdrop-filter:blur(6px);padding:7px 15px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.4px}
+.hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:14px;text-decoration:none;font-weight:700;font-size:15px;transition:transform .18s ease,box-shadow .18s ease;will-change:transform}
+.btn:active{transform:scale(.96)}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#241a04;box-shadow:0 12px 30px rgba(201,162,75,.4)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.5);color:#fff;background:rgba(255,255,255,.06)}
+@media(hover:hover){.btn:hover{transform:translateY(-2px)}.btn-gold:hover{box-shadow:0 18px 38px rgba(201,162,75,.5)}}
+.scroll-hint{margin-top:34px;color:#9fc6cd;font-size:12px;letter-spacing:2.5px;text-transform:uppercase}
+.scroll-hint i{display:block;width:22px;height:22px;margin:8px auto 0;border-right:2px solid var(--gold2);border-bottom:2px solid var(--gold2);transform:rotate(45deg);animation:bounce 1.8s ease-in-out infinite}
+@keyframes bounce{0%,100%{transform:rotate(45deg) translate(0,0);opacity:.5}50%{transform:rotate(45deg) translate(5px,5px);opacity:1}}
+
+/* ---------- OFFER ---------- */
+.offer{position:relative;margin:-34px auto 0;max-width:760px;padding:0 18px;z-index:3}
+.offer-inner{background:linear-gradient(120deg,#0a5a6b,var(--deep) 55%);border:1px solid rgba(232,201,122,.55);border-radius:20px;color:#fff;padding:22px 22px;display:flex;gap:18px;align-items:center;box-shadow:0 24px 50px rgba(1,60,72,.28);overflow:hidden;position:relative}
+.offer-inner::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.22),transparent);transform:skewX(-18deg);animation:sweep 3.6s ease-in-out infinite}
+@keyframes sweep{0%{left:-80%}55%,100%{left:130%}}
+.offer .pct{font-family:Fraunces,serif;font-size:52px;line-height:1;color:var(--gold2);white-space:nowrap}
+.offer h3{font-size:17px;margin-bottom:3px}
+.offer p{font-size:13.5px;color:#cfe6ea}
+@media(max-width:520px){.offer-inner{flex-direction:column;text-align:center;gap:8px}}
+
+/* ---------- SECTIONS ---------- */
+section{padding:44px 0 2px}
+.sec-head{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+.sec-num{font-family:Fraunces,serif;font-size:15px;color:var(--gold);border:1.5px solid var(--gold);border-radius:50%;width:38px;height:38px;display:flex;align-items:center;justify-content:center;flex:none;background:#fff}
+h2{font-family:Fraunces,Georgia,serif;font-size:clamp(24px,6vw,30px);color:var(--deep);font-weight:700}
+.sub{color:var(--muted);font-size:14.5px;margin:2px 0 18px 52px}
+@media(max-width:520px){.sub{margin-left:0}}
+
+/* reveal on scroll */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}*{animation:none!important}}
+
+/* ---------- DOC CARDS ---------- */
+.doc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:14px;display:flex;gap:16px;box-shadow:0 6px 22px rgba(1,60,72,.05);transition:transform .2s ease,box-shadow .2s ease;position:relative;overflow:hidden}
+.doc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(var(--teal),var(--gold))}
+@media(hover:hover){.doc:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(1,60,72,.12)}}
+.doc .ic{flex:none;width:52px;height:52px;border-radius:14px;background:linear-gradient(145deg,#e8f4f6,#f3ecd9);display:flex;align-items:center;justify-content:center;font-size:24px}
+.doc h3{font-size:16.5px;color:var(--deep);margin-bottom:3px}
+.doc p{font-size:14px;color:var(--muted)}
+.btnrow{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.btn-sm{padding:11px 20px;font-size:14px;border-radius:11px}
+.btn-primary{background:linear-gradient(135deg,var(--teal2),var(--teal));color:#fff;box-shadow:0 10px 24px rgba(0,138,158,.32)}
 .btn-outline{border:1.5px solid var(--teal);color:var(--teal);background:#fff}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-@media(max-width:520px){.grid{grid-template-columns:1fr}}
-.svc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 15px;font-size:14px;font-weight:600;color:var(--deep)}
-.svc span{display:block;font-weight:400;color:var(--muted);font-size:13px;margin-top:2px}
-.store{display:flex;justify-content:space-between;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 15px;margin-bottom:9px;text-decoration:none;color:var(--deep);font-weight:600;font-size:15px}
-.store:active{transform:scale(.99)}
-.store em{font-style:normal;color:var(--teal);font-size:13px;font-weight:700}
-ol.steps{margin:4px 0 14px 20px;font-size:15px}
-ol.steps li{margin-bottom:8px}
-.contact a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 15px;margin-bottom:9px;text-decoration:none;color:var(--deep);font-weight:600}
-.contact a span{display:block;color:var(--muted);font-weight:400;font-size:13px}
-footer{text-align:center;color:var(--muted);font-size:13px;padding:28px 18px 8px}
-.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(247,245,239,.96);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
-.sticky .inner{max-width:720px;margin:0 auto;display:flex;gap:10px}
-.sticky a{flex:1;text-align:center;padding:14px;border-radius:12px;text-decoration:none;font-weight:700;font-size:15px}
-.wa{background:#25D366;color:#fff}
-.call{background:var(--deep);color:#fff}
+
+/* ---------- SERVICES ---------- */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.svc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+@media(hover:hover){.svc:hover{transform:translateY(-3px);border-color:var(--teal2);box-shadow:0 14px 32px rgba(1,60,72,.1)}}
+.svc .ic{font-size:26px;margin-bottom:8px;display:block}
+.svc b{color:var(--deep);font-size:15.5px}
+.svc span{display:block;color:var(--muted);font-size:13.5px;margin-top:3px;font-weight:400}
+
+/* ---------- STORES ---------- */
+.store{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 17px;margin-bottom:10px;text-decoration:none;color:var(--deep);font-weight:600;font-size:15px;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.store:active{transform:scale(.985)}
+@media(hover:hover){.store:hover{transform:translateX(4px);border-color:var(--gold);box-shadow:0 10px 26px rgba(1,60,72,.1)}}
+.store .cat{display:block;font-size:12px;color:var(--muted);font-weight:500;margin-top:1px}
+.store em{font-style:normal;color:var(--teal);font-size:13px;font-weight:800;white-space:nowrap;margin-left:12px}
+
+/* ---------- STEPS ---------- */
+.steps{position:relative;margin-left:19px;padding-left:34px}
+.steps::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--teal),var(--gold));border-radius:2px}
+.step{position:relative;padding:10px 0}
+.step::before{content:attr(data-n);position:absolute;left:-51px;top:8px;width:34px;height:34px;border-radius:50%;background:var(--deep);color:var(--gold2);font-family:Fraunces,serif;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px;box-shadow:0 8px 18px rgba(1,60,72,.25)}
+.step b{color:var(--deep);font-size:15.5px}
+.step p{color:var(--muted);font-size:14px}
+
+/* ---------- CONTACT ---------- */
+.contact a{display:flex;align-items:center;gap:15px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:11px;text-decoration:none;color:var(--deep);font-weight:700;transition:transform .18s ease,box-shadow .18s ease}
+.contact a:active{transform:scale(.985)}
+@media(hover:hover){.contact a:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(1,60,72,.11)}}
+.contact .ic{flex:none;width:46px;height:46px;border-radius:13px;display:flex;align-items:center;justify-content:center;font-size:21px;background:linear-gradient(145deg,#e8f4f6,#f3ecd9)}
+.contact span{display:block;color:var(--muted);font-weight:500;font-size:13px}
+.contact .go{margin-left:auto;color:var(--teal);font-weight:800}
+
+footer{text-align:center;color:var(--muted);font-size:13px;padding:40px 18px 6px}
+footer b{color:var(--deep);font-family:Fraunces,serif;font-size:16px}
+
+/* ---------- STICKY CTA ---------- */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:10;background:rgba(247,245,239,.88);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:11px 14px calc(11px + env(safe-area-inset-bottom))}
+.sticky .inner{max-width:760px;margin:0 auto;display:flex;gap:11px}
+.sticky a{flex:1;text-align:center;padding:15px;border-radius:14px;text-decoration:none;font-weight:800;font-size:15.5px;transition:transform .15s ease}
+.sticky a:active{transform:scale(.96)}
+.wa{background:linear-gradient(135deg,#2be07a,#1eb85c);color:#fff;box-shadow:0 12px 28px rgba(37,211,102,.4);position:relative}
+.wa::after{content:"";position:absolute;inset:0;border-radius:14px;box-shadow:0 0 0 0 rgba(37,211,102,.55);animation:pulse 2.2s ease-out infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 13px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.call{background:linear-gradient(135deg,#0a5a6b,var(--deep));color:#fff}
 </style>
 </head>
 <body>
-<header>
+
+<header class="hero">
+  <div class="grid-lines"></div>
   <div class="wrap">
-    <img src="logo.png" alt="Growth By Click logo">
-    <h1>Growth By Click</h1>
-    <p>E-commerce &amp; Digital Marketing Agency, Indore<br>Amazon • Flipkart • Meesho Account Management &amp; Growth</p>
+    <div class="logo-ring"><img src="logo.png" alt="Growth By Click logo"></div>
+    <div class="eyebrow">E-commerce &amp; Digital Marketing Agency</div>
+    <h1>Growth <span class="shine">By Click</span></h1>
+    <p>Amazon, Flipkart aur Meesho par seller ka business grow karna hi humara kaam hai — account management se lekar ads aur Brand Store tak, sab ek hi team ke saath.</p>
+    <div class="platforms"><span>Amazon</span><span>Flipkart</span><span>Meesho</span><span>Myntra</span><span>Ajio</span><span>Etsy</span><span>eBay</span></div>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="https://wa.me/919977077027" target="_blank" rel="noopener">💬 WhatsApp par Baat Karein</a>
+      <a class="btn btn-ghost" href="#documents">📄 Details Dekhein</a>
+    </div>
+    <div class="scroll-hint">Scroll karein<i></i></div>
   </div>
 </header>
-<div class="offer">🎉 New Year Offer — 40% OFF on Actual Price<small>Limited time ke liye hi hai. Aaj hi apna slot confirm karein.</small></div>
+
+<div class="offer reveal">
+  <div class="offer-inner">
+    <div class="pct">40%<span style="font-size:24px"> OFF</span></div>
+    <div>
+      <h3>🎉 New Year Offer — Actual Price Par</h3>
+      <p>Pehli baar Growth By Click ki services par 40% OFF, sirf New Year ke liye. Limited time ke liye hi hai — aaj hi apna slot confirm karein.</p>
+    </div>
+  </div>
+</div>
 
 <main class="wrap">
 
-<section>
-  <h2>📄 Documents</h2>
-  <p class="sub">Humari company, plans aur agreement ki complete details — ek tap mein dekhein ya download karein.</p>
+<section id="documents">
+  <div class="sec-head reveal"><div class="sec-num">1</div><h2>Documents</h2></div>
+  <p class="sub reveal">Humari company, plans aur agreement ki complete details — ek tap mein dekhein ya download karein.</p>
 
-  <div class="card">
-    <h3>Company Proposal</h3>
-    <p>Growth By Click ke baare mein, humari services aur kaam karne ka tareeka.</p>
-    <div class="btnrow">
-      <a class="btn btn-primary" href="GrowthByClick_Proposal.pdf" target="_blank" rel="noopener">View PDF</a>
-      <a class="btn btn-outline" href="GrowthByClick_Proposal.pdf" download>Download</a>
+  <div class="doc reveal">
+    <div class="ic">🏢</div>
+    <div>
+      <h3>Company Proposal</h3>
+      <p>Growth By Click ke baare mein, humari services aur kaam karne ka tareeka.</p>
+      <div class="btnrow">
+        <a class="btn btn-sm btn-primary" href="GrowthByClick_Proposal.pdf" target="_blank" rel="noopener">View PDF</a>
+        <a class="btn btn-sm btn-outline" href="GrowthByClick_Proposal.pdf" download>Download</a>
+      </div>
     </div>
   </div>
 
-  <div class="card">
-    <h3>Marketplace Management &amp; Growth Proposal</h3>
-    <p>Amazon, Flipkart aur Meesho account management plans. Pricing details pages 4–12 par hain — monthly, quarterly, Bronze/Silver/Gold packages aur listing plans.</p>
-    <div class="btnrow">
-      <a class="btn btn-primary" href="Growth_By_Click_Complete_Marketplace_Growth_Proposal.pdf" target="_blank" rel="noopener">View PDF</a>
-      <a class="btn btn-outline" href="Growth_By_Click_Complete_Marketplace_Growth_Proposal.pdf" download>Download</a>
+  <div class="doc reveal d1">
+    <div class="ic">📈</div>
+    <div>
+      <h3>Marketplace Management &amp; Growth Proposal</h3>
+      <p>Amazon, Flipkart aur Meesho account management plans. Pricing details pages 4–12 par hain — monthly, quarterly, Bronze/Silver/Gold packages aur listing plans.</p>
+      <div class="btnrow">
+        <a class="btn btn-sm btn-primary" href="Growth_By_Click_Complete_Marketplace_Growth_Proposal.pdf" target="_blank" rel="noopener">View PDF</a>
+        <a class="btn btn-sm btn-outline" href="Growth_By_Click_Complete_Marketplace_Growth_Proposal.pdf" download>Download</a>
+      </div>
     </div>
   </div>
 
-  <div class="card">
-    <h3>Sample Draft Agreement</h3>
-    <p>Ye sirf reference ke liye sample draft hai, isliye company letterhead par nahi hai. Final agreement onboarding aur payment complete hone par official letterhead, company seal aur authorized signature ke saath milega.</p>
-    <div class="btnrow">
-      <a class="btn btn-primary" href="Growth_By_Click_Draft_Ecommerce_Service_Agreementonly_for_review.pdf" target="_blank" rel="noopener">View PDF</a>
-      <a class="btn btn-outline" href="Growth_By_Click_Draft_Ecommerce_Service_Agreementonly_for_review.pdf" download>Download</a>
+  <div class="doc reveal d2">
+    <div class="ic">📝</div>
+    <div>
+      <h3>Sample Draft Agreement</h3>
+      <p>Ye sirf reference ke liye sample draft hai, isliye company letterhead par nahi hai. Final agreement onboarding aur payment complete hone par official letterhead, company seal aur authorized signature ke saath milega.</p>
+      <div class="btnrow">
+        <a class="btn btn-sm btn-primary" href="Growth_By_Click_Draft_Ecommerce_Service_Agreementonly_for_review.pdf" target="_blank" rel="noopener">View PDF</a>
+        <a class="btn btn-sm btn-outline" href="Growth_By_Click_Draft_Ecommerce_Service_Agreementonly_for_review.pdf" download>Download</a>
+      </div>
     </div>
   </div>
 </section>
 
 <section>
-  <h2>🚀 Humari Services</h2>
-  <p class="sub">Seller ke business ko har platform par grow karne ke liye complete support.</p>
+  <div class="sec-head reveal"><div class="sec-num">2</div><h2>Humari Services</h2></div>
+  <p class="sub reveal">Seller ke business ko har platform par grow karne ke liye complete support.</p>
   <div class="grid">
-    <div class="svc">Marketplace Account Management<span>Amazon, Flipkart, Meesho, Myntra, Ajio, Etsy, eBay</span></div>
-    <div class="svc">Listing, SEO &amp; A+ Content<span>Brand Store creation ke saath</span></div>
-    <div class="svc">Meta &amp; Google Ads<span>Performance marketing aur lead generation</span></div>
-    <div class="svc">Social Media Management<span>Content, reels aur brand growth</span></div>
-    <div class="svc">Shopify &amp; Website<span>Store setup aur management</span></div>
-    <div class="svc">Influencer &amp; Dropshipping<span>SEO / GEO optimization ke saath</span></div>
+    <div class="svc reveal"><span class="ic">🛒</span><b>Marketplace Account Management</b><span>Amazon, Flipkart, Meesho, Myntra, Ajio, Etsy, eBay</span></div>
+    <div class="svc reveal d1"><span class="ic">✨</span><b>Listing, SEO &amp; A+ Content</b><span>Brand Store creation ke saath premium listing</span></div>
+    <div class="svc reveal"><span class="ic">🎯</span><b>Meta &amp; Google Ads</b><span>Performance marketing aur lead generation</span></div>
+    <div class="svc reveal d1"><span class="ic">📱</span><b>Social Media Management</b><span>Content, reels aur brand growth</span></div>
+    <div class="svc reveal"><span class="ic">🌐</span><b>Shopify &amp; Website</b><span>Store setup aur complete management</span></div>
+    <div class="svc reveal d1"><span class="ic">🤝</span><b>Influencer &amp; Dropshipping</b><span>SEO / GEO optimization ke saath</span></div>
   </div>
 </section>
 
 <section>
-  <h2>🛍️ Amazon Brand Store Portfolio</h2>
-  <p class="sub">Humne alag-alag categories mein jo Brand Stores create aur design kiye hain, unke live samples dekhein.</p>
-  <a class="store" href="https://www.amazon.in/stores/NAVGYA/page/E4B80BA3-20B3-405F-9992-3F4DA6E0BC6D" target="_blank" rel="noopener">NAVGYA <em>View Store →</em></a>
-  <a class="store" href="https://www.amazon.in/stores/BhojMasale/page/1F634094-CE8D-4C3D-B08E-16C38BA0D1CB" target="_blank" rel="noopener">Bhoj Masale <em>View Store →</em></a>
-  <a class="store" href="https://www.amazon.in/stores/Xspark/page/0DCAAF47-0850-4EA3-8193-93B17BC57DD7" target="_blank" rel="noopener">Xspark <em>View Store →</em></a>
-  <a class="store" href="https://www.amazon.in/stores/NANIKIKAHANI/page/CC25FB9B-87B5-4249-9FB0-C0F136F87661" target="_blank" rel="noopener">Nani Ki Kahani <em>View Store →</em></a>
-  <a class="store" href="https://www.amazon.in/stores/SundradiEssential/page/C2A800BD-AECB-4079-87DD-1B6E615C0322" target="_blank" rel="noopener">Sundradi Essential <em>View Store →</em></a>
-  <a class="store" href="https://www.amazon.in/stores/Livnexo/page/0383D4BE-78D3-47E2-B5F9-7422EDE8AD15" target="_blank" rel="noopener">Livnexo <em>View Store →</em></a>
-  <a class="store" href="https://www.amazon.in/stores/SPIVORA-Thisisforyou/page/CF9DD0AB-2DD5-4E4C-A03B-5B4EEFFA6845" target="_blank" rel="noopener">SPIVORA – This Is For You <em>View Store →</em></a>
-  <a class="store" href="https://www.amazon.in/stores/SaiMediconEngineeringWorks/page/6AC6ED06-3C88-489C-B3ED-8D49C8AAFB08" target="_blank" rel="noopener">Sai Medicon Engineering Works <em>View Store →</em></a>
-  <a class="store" href="https://www.amazon.in/stores/GlowTrendEnterprises/page/087C4B3A-A1F9-4255-B6E2-3EB8807793F3" target="_blank" rel="noopener">GlowTrend Enterprises <em>View Store →</em></a>
-  <a class="store" href="https://www.amazon.in/stores/Forester/page/AD4C20E1-ED8E-42CB-AE20-220163C210ED" target="_blank" rel="noopener">Forester <em>View Store →</em></a>
-  <a class="store" href="https://www.amazon.in/stores/OrganoIndia/page/B153982B-AD54-4009-9710-516276BEF357" target="_blank" rel="noopener">Organo India <em>View Store →</em></a>
+  <div class="sec-head reveal"><div class="sec-num">3</div><h2>Amazon Brand Store Portfolio</h2></div>
+  <p class="sub reveal">Humne alag-alag categories mein jo Brand Stores create aur design kiye hain, unke live samples dekhein.</p>
+  <a class="store reveal" href="https://www.amazon.in/stores/NAVGYA/page/E4B80BA3-20B3-405F-9992-3F4DA6E0BC6D" target="_blank" rel="noopener"><span>NAVGYA<span class="cat">Amazon Brand Store</span></span><em>View Store →</em></a>
+  <a class="store reveal" href="https://www.amazon.in/stores/BhojMasale/page/1F634094-CE8D-4C3D-B08E-16C38BA0D1CB" target="_blank" rel="noopener"><span>Bhoj Masale<span class="cat">Amazon Brand Store</span></span><em>View Store →</em></a>
+  <a class="store reveal" href="https://www.amazon.in/stores/Xspark/page/0DCAAF47-0850-4EA3-8193-93B17BC57DD7" target="_blank" rel="noopener"><span>Xspark<span class="cat">Amazon Brand Store</span></span><em>View Store →</em></a>
+  <a class="store reveal" href="https://www.amazon.in/stores/NANIKIKAHANI/page/CC25FB9B-87B5-4249-9FB0-C0F136F87661" target="_blank" rel="noopener"><span>Nani Ki Kahani<span class="cat">Amazon Brand Store</span></span><em>View Store →</em></a>
+  <a class="store reveal" href="https://www.amazon.in/stores/SundradiEssential/page/C2A800BD-AECB-4079-87DD-1B6E615C0322" target="_blank" rel="noopener"><span>Sundradi Essential<span class="cat">Amazon Brand Store</span></span><em>View Store →</em></a>
+  <a class="store reveal" href="https://www.amazon.in/stores/Livnexo/page/0383D4BE-78D3-47E2-B5F9-7422EDE8AD15" target="_blank" rel="noopener"><span>Livnexo<span class="cat">Amazon Brand Store</span></span><em>View Store →</em></a>
+  <a class="store reveal" href="https://www.amazon.in/stores/SPIVORA-Thisisforyou/page/CF9DD0AB-2DD5-4E4C-A03B-5B4EEFFA6845" target="_blank" rel="noopener"><span>SPIVORA – This Is For You<span class="cat">Amazon Brand Store</span></span><em>View Store →</em></a>
+  <a class="store reveal" href="https://www.amazon.in/stores/SaiMediconEngineeringWorks/page/6AC6ED06-3C88-489C-B3ED-8D49C8AAFB08" target="_blank" rel="noopener"><span>Sai Medicon Engineering Works<span class="cat">Amazon Brand Store</span></span><em>View Store →</em></a>
+  <a class="store reveal" href="https://www.amazon.in/stores/GlowTrendEnterprises/page/087C4B3A-A1F9-4255-B6E2-3EB8807793F3" target="_blank" rel="noopener"><span>GlowTrend Enterprises<span class="cat">Amazon Brand Store</span></span><em>View Store →</em></a>
+  <a class="store reveal" href="https://www.amazon.in/stores/Forester/page/AD4C20E1-ED8E-42CB-AE20-220163C210ED" target="_blank" rel="noopener"><span>Forester<span class="cat">Amazon Brand Store</span></span><em>View Store →</em></a>
+  <a class="store reveal" href="https://www.amazon.in/stores/OrganoIndia/page/B153982B-AD54-4009-9710-516276BEF357" target="_blank" rel="noopener"><span>Organo India<span class="cat">Amazon Brand Store</span></span><em>View Store →</em></a>
 </section>
 
 <section>
-  <h2>✅ Start Kaise Karein</h2>
-  <ol class="steps">
-    <li>Apna plan confirm karein</li>
-    <li>Payment complete karein</li>
-    <li>Official letterhead par agreement milega — company seal aur authorized signature ke saath</li>
-    <li>Account access aur documents share karein</li>
-    <li>Humari team kaam start kar degi — aapko ek dedicated account manager milega</li>
-  </ol>
+  <div class="sec-head reveal"><div class="sec-num">4</div><h2>Start Kaise Karein</h2></div>
+  <p class="sub reveal">Sirf 5 simple steps mein humari team aapke account par kaam shuru kar degi.</p>
+  <div class="steps">
+    <div class="step reveal" data-n="1"><b>Plan confirm karein</b><p>Apne business ke hisaab se sahi plan choose karein.</p></div>
+    <div class="step reveal" data-n="2"><b>Payment complete karein</b><p>Offer price par payment karke apna slot lock karein.</p></div>
+    <div class="step reveal" data-n="3"><b>Official agreement milega</b><p>Company letterhead par, seal aur authorized signature ke saath.</p></div>
+    <div class="step reveal" data-n="4"><b>Account access share karein</b><p>Documents aur account access humari team ko dein.</p></div>
+    <div class="step reveal" data-n="5"><b>Kaam shuru</b><p>Aapko ek dedicated account manager milega aur growth ka kaam start ho jayega.</p></div>
+  </div>
 </section>
 
 <section class="contact">
-  <h2>📞 Contact</h2>
-  <p class="sub">Koi bhi doubt ho, seedha message ya call karein.</p>
-  <a href="https://wa.me/919977077027" target="_blank" rel="noopener">WhatsApp — 99770 77027<span>Chat shuru karne ke liye tap karein</span></a>
-  <a href="tel:+919977077027">Call — 99770 77027<span>Growth By Click, Indore</span></a>
-  <a href="https://www.growthbyclick.com" target="_blank" rel="noopener">www.growthbyclick.com<span>Humari website</span></a>
-  <a href="https://instagram.com/growthbyclick.co" target="_blank" rel="noopener">Instagram — @growthbyclick.co<span>Tips, reels aur updates</span></a>
-  <a href="mailto:growthbyclick@gmail.com">growthbyclick@gmail.com<span>Email karein</span></a>
+  <div class="sec-head reveal"><div class="sec-num">5</div><h2>Contact</h2></div>
+  <p class="sub reveal">Koi bhi doubt ho, seedha message ya call karein.</p>
+  <a class="reveal" href="https://wa.me/919977077027" target="_blank" rel="noopener"><span class="ic">💬</span><span>WhatsApp — 99770 77027<span>Chat shuru karne ke liye tap karein</span></span><span class="go">→</span></a>
+  <a class="reveal" href="tel:+919977077027"><span class="ic">📞</span><span>Call — 99770 77027<span>Growth By Click, Indore</span></span><span class="go">→</span></a>
+  <a class="reveal" href="https://www.growthbyclick.com" target="_blank" rel="noopener"><span class="ic">🌐</span><span>www.growthbyclick.com<span>Humari website</span></span><span class="go">→</span></a>
+  <a class="reveal" href="https://instagram.com/growthbyclick.co" target="_blank" rel="noopener"><span class="ic">📸</span><span>Instagram — @growthbyclick.co<span>Tips, reels aur updates</span></span><span class="go">→</span></a>
+  <a class="reveal" href="mailto:growthbyclick@gmail.com"><span class="ic">✉️</span><span>growthbyclick@gmail.com<span>Email karein</span></span><span class="go">→</span></a>
 </section>
 
 </main>
-<footer>Growth By Click • E-commerce &amp; Digital Marketing Agency • Indore, Madhya Pradesh</footer>
+<footer><b>Growth By Click</b><br>E-commerce &amp; Digital Marketing Agency • Indore, Madhya Pradesh</footer>
 
 <div class="sticky"><div class="inner">
   <a class="wa" href="https://wa.me/919977077027" target="_blank" rel="noopener">💬 WhatsApp Karein</a>
   <a class="call" href="tel:+919977077027">📞 Call Karein</a>
 </div></div>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+  },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
 </body>
 </html>
